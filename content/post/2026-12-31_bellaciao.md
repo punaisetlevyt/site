@@ -9,7 +9,7 @@ tags:
   - Antifasismi
 
 ---
-Uuden vuoden kunniaksi taas uusi työväenlaulutorstai ja kuuntelussa kappale, jota tuskin kukaan tarvitsee esitellä: ”Bella ciao”. Tämä on kansainvälisen poliittisten laulujen kulmakiviä ja pesunkestävä klassikko lukuisilla kielillä. 
+Uuden vuoden kunniaksi taas uusi työväenlaulutorstai ja kuuntelussa kappale, jota tuskin kukaan tarvitsee esitellä: ”Bella ciao”. Tämä on kansainvälisen poliittisten laulujen kulmakiviä ja pesunkestävä klassikko. 
 
 Laulu on alunperin ollut Pohjois-Italian riisipelloilla laulettu työlaulu. Kansainvälisesti tunnetuksi sen teki italialainen partisaaniliike, ja toisen maailmansodan jälkeen laulu on tullut kansainvälisen antifasistisen vastarinnan ääneksi.
 
@@ -28,3 +28,7 @@ bella ciao, bella ciao,
 bella ciao, ciao, ciao, 
 Vapautta, oikeutta
 puolustaa on arvokkain”
+
+Alkuperäiskielellä Youtubessa:
+
+https://www.youtube.com/watch?v=4CI3lhyNKfo
