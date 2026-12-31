@@ -17,17 +17,17 @@ Versioita on lukuisilla kielillä, suomeksikin pari eri käännöstä. Allaoleva
 
 Omalla levylautasella tänään versio alkuperäiskielellä, 1976 italiassa julkaistulta kokoelmalevyltä "Avanti Popolo! Forward People!".
 
-“Erään kerran, näin kertoo laulu,
-bella ciao, bella ciao
-bella ciao, ciao, ciao
-Luona vuoren, taisto nuoren
-partisaanin alkaa sai
+*“Erään kerran, näin kertoo laulu, 
+bella ciao, bella ciao 
+bella ciao, ciao, ciao 
+Luona vuoren, taisto nuoren 
+partisaanin alkaa sai 
 
-Mukaan riensin kun kutsun kuulin, 
+Mukaan riensin kun kutsun kuulin,  
 bella ciao, bella ciao, 
 bella ciao, ciao, ciao, 
-Vapautta, oikeutta
-puolustaa on arvokkain”
+Vapautta, oikeutta 
+puolustaa on arvokkain”*
 
 Alkuperäiskielellä Youtubessa:
 
