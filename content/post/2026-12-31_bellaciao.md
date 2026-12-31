@@ -13,7 +13,7 @@ Uuden vuoden kunniaksi taas uusi työväenlaulutorstai ja kuuntelussa kappale, j
 
 Laulu on alunperin ollut Pohjois-Italian riisipelloilla laulettu työlaulu. Kansainvälisesti tunnetuksi sen teki italialainen partisaaniliike, ja toisen maailmansodan jälkeen laulu on tullut kansainvälisen antifasistisen vastarinnan ääneksi.
 
-Versioita on lukuisilla kielillä, suomeksikin pari eri käännöstä. Allaoleva pätkä on ymmärtääkseni Pentti Saaritsalta. Agit-Propin lauluvihossa taas esimerkiksi on toiset sanat. 
+Versioita on lukuisilla kielillä, suomeksikin pari eri käännöstä. Allaoleva pätkä on Agit-Propin lauluvihosta, mutta en ole varma kenen sanoitus tämä on. 
 
 Omalla levylautasella tänään versio alkuperäiskielellä, 1976 italiassa julkaistulta kokoelmalevyltä "Avanti Popolo! Forward People!".
 
