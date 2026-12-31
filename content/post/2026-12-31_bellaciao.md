@@ -1,6 +1,6 @@
 ---
 title: "Bella Ciao"
-images: ["/2026-11-05_torpe.jpg"]
+images: ["2026-12-31_bellaciao.jpg"]
 date: '2026-12-31'
 image: "2026-12-31_bellaciao.jpg"
 categories:
